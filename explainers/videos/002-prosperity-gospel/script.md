@@ -1,6 +1,6 @@
 # Video 002: "Does God promise to make you rich?" (the prosperity gospel)
 
-**Status:** draft for approval (Stage 2)
+**Status:** approved (Stage 2)
 **Length target:** 750–850 narration words (about 5 min at Eric's pace)
 **Bible text on screen:** Berean Standard Bible (BSB), public domain. Quotes were checked word for word against the BSB.
 **⚠️ = a point where Christians read Scripture differently** (notes at the bottom).

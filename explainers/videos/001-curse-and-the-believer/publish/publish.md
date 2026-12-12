@@ -9,7 +9,7 @@
 | # | Title | Why |
 |---|---|---|
 | **1 (recommended)** | **Can a Curse Touch a Believer? What the Bible Says** | Matches the thumbnail question word for word and adds the search phrase "what the Bible says". |
-| 2 | Can a Curse Touch a Christian? A Bible Answer | "Christian" is searched more than "believer". Use it if you pick thumbnail A, which already says "believer". |
+| 2 | Can a Christian Be Cursed? What the Bible Says | People search "Christian", not "believer" (see `research/benchmark.md`). Test it against title 1 with Test & Compare once the channel can. |
 | 3 | Witchcraft, Curses and the Christian: What Scripture Really Says | Broader search terms, with less curiosity pull. |
 | 4 | "Someone Has Cursed You": Should a Christian Be Afraid? | Story-led and emotional. Good for testing later. |
 
@@ -18,7 +18,7 @@ Keep titles honest. The video doesn't cover generational curses, so don't put "g
 ## 2. Description (paste as is)
 
 ```
-A prophet tells Ruth that a relative has cursed her, and that it will stay until she pays for deliverance. Many of us have heard words like that. So can a curse really touch someone who belongs to Christ?
+Can a Christian be cursed? A prophet tells Ruth that a relative has cursed her, and that it will stay until she pays for deliverance. Many of us have heard words like that. So can a curse really touch someone who belongs to Christ?
 
 We take the question seriously and take it to Scripture: Pharaoh's magicians, Job, Elisha's chariots of fire, Balaam, Proverbs 26:2, the cross, and what it means to live free from fear.
 
@@ -83,13 +83,15 @@ This is a question many of us carry quietly, so we'd love to hear from you:
 • Do you read these verses differently? Maybe you hold the deliverance view we described. Tell us why, with Scripture. We'll read it with respect, and we might learn something.
 • Any question you'd like us to take to the Bible next?
 
+Wondering if prayer is enough, or if you need a ritual? Christ's finished work needs no ritual added to it (Hebrews 10:14; Colossians 2:15).
+
 If you're afraid right now: you don't need to pay anyone for God's protection. Talk to God directly (Hebrews 4:16), and find a mature believer you trust to pray with you.
 ```
 
 ## 6. Tags (YouTube "Tags" field)
 
 ```
-can a curse touch a believer, can a christian be cursed, curses and christians, witchcraft bible, witchcraft christian, does witchcraft work on christians, proverbs 26:2, deliverance ministry, african church, christian fear, spiritual warfare bible, balaam curse, bible answers, christian explainer
+can a christian be cursed, can a curse touch a believer, curses and christians, witchcraft bible, witchcraft christian, does witchcraft work on christians, proverbs 26:2, deliverance ministry, african church, christian fear, spiritual warfare bible, balaam curse, bible answers, christian explainer
 ```
 
 Tags matter little for ranking these days. Title, thumbnail and description do most of the work.

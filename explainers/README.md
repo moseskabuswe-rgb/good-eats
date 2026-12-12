@@ -61,4 +61,4 @@ YouTube search works from cloud sessions; transcripts and Reddit thread reading 
 | # | Title | Stage |
 |---|---|---|
 | 001 | Can a curse touch a believer? | Ready to upload (thumbnail A) |
-| 002 | Does God promise to make you rich? (prosperity gospel) | Script (Stage 2) |
+| 002 | Does God promise to make you rich? (prosperity gospel) | Storyboard (Stage 3) |
