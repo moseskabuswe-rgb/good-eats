@@ -56,3 +56,4 @@ Build outputs (`build/`) aren't committed except `timeline.json` and `captions.s
 | # | Title | Stage |
 |---|---|---|
 | 001 | Can a curse touch a believer? | Ready to upload (thumbnail A) |
+| 002 | Does God promise to make you rich? (prosperity gospel) | Script (Stage 2) |
