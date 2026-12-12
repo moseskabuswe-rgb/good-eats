@@ -65,7 +65,7 @@ Three mock-ups, all 1280×720 in the channel's own style:
 
 | | File | Idea | Verdict |
 |---|---|---|---|
-| **A** | `thumb-A-the-question.jpg` | Your idea: the question itself, large, with the ink swallow perched on the "?". | **Recommended for launch.** It's the clearest and matches title 1. The swallow becomes a recognisable channel mark. |
+| **A ✅ chosen** | `thumb-A-the-question.jpg` | Your idea: the question itself, large, with the ink swallow perched on the "?". | **Recommended for launch.** It's the clearest and matches title 1. The swallow becomes a recognisable channel mark. |
 | B | `thumb-B-touch-you.jpg` | Night indigo, Ruth's worried face, the swallow circling. "Can a curse touch YOU?" | Most emotional, with the most contrast in a busy feed. Best test challenger. |
 | C | `thumb-C-the-answer.jpg` | Ruth in a ring of light, the swallow bouncing off. "Can a curse touch me?" | Hints at the answer, so it's less curiosity-driven. Keep it for a Shorts cover or community post. |
 

@@ -49,10 +49,10 @@ Build outputs (`build/`) aren't committed except `timeline.json` and `captions.s
 2. Script: `videos/<id>/script.md` ✅
 3. Storyboard and style frames ✅
 4. Voice samples ✅ (`am_eric`, speed 1.08, 0.3 s pauses, sharper vocal mix)
-5. Production (16:9 video plus a 60-second vertical cut)
-6. Publish pack
+5. Production (16:9 video plus a 60-second vertical cut) ✅
+6. Publish pack: `videos/<id>/publish/publish.md` ✅
 
 ## Videos
 | # | Title | Stage |
 |---|---|---|
-| 001 | Can a curse touch a believer? | Production (Stage 5) |
+| 001 | Can a curse touch a believer? | Ready to upload (thumbnail A) |
