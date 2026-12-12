@@ -52,6 +52,11 @@ Build outputs (`build/`) aren't committed except `timeline.json` and `captions.s
 5. Production (16:9 video plus a 60-second vertical cut) ✅
 6. Publish pack: `videos/<id>/publish/publish.md` ✅
 
+## Research (optional)
+Topic benchmarks live in `research/`. To refresh them, install Agent Reach from GitHub (not the PyPI package of the same name):
+`uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip && agent-reach setup`
+YouTube search works from cloud sessions; transcripts and Reddit thread reading are blocked there.
+
 ## Videos
 | # | Title | Stage |
 |---|---|---|
