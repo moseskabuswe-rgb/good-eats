@@ -77,10 +77,20 @@ def main():
     chunks, timings, t = [], [], 0.0
     gap = np.zeros(int(SR * a.pause), dtype=np.float32)
     for r in wanted:
-        audio = np.concatenate([seg.audio.numpy() if hasattr(seg.audio, "numpy") else seg.audio
-                                for seg in pipe(rows[r], voice=a.voice, speed=a.speed)])
+        parts, words, off = [], [], 0.0
+        for seg in pipe(rows[r], voice=a.voice, speed=a.speed):
+            audio = seg.audio.numpy() if hasattr(seg.audio, "numpy") else seg.audio
+            for tok in seg.tokens or []:
+                if tok.start_ts is None or not re.search(r"\w", tok.text):
+                    if words and tok.text.strip():  # attach punctuation to the previous word
+                        words[-1]["w"] += tok.text
+                    continue
+                words.append({"w": tok.text, "s": round(t + off + tok.start_ts, 3), "e": round(t + off + tok.end_ts, 3)})
+            parts.append(audio)
+            off += len(audio) / SR
+        audio = np.concatenate(parts)
         dur = len(audio) / SR
-        timings.append({"row": r, "start": round(t, 3), "end": round(t + dur, 3), "text": rows[r]})
+        timings.append({"row": r, "start": round(t, 3), "end": round(t + dur, 3), "text": rows[r], "words": words})
         chunks += [audio, gap]
         t += dur + a.pause
 

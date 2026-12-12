@@ -20,15 +20,39 @@ A pipeline for short animated explainer videos on Christian theology questions t
 
 API keys, if any are ever added, come from environment variables only. None go in code.
 
+## Setup (once)
+```bash
+apt-get install -y espeak-ng ffmpeg imagemagick
+python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
+npm i -g playwright   # or use a preinstalled Playwright + Chromium
+```
+
+## Making a video
+Every video lives in `videos/<id>-<slug>/`: `script.md` (approved script), `storyboard/` (style frames and shot list), and `scenes.mjs` (this video's own drawings and animation).
+
+```bash
+V=videos/001-curse-and-the-believer
+.venv/bin/python tools/narrate.py $V/script.md --voice am_michael --out $V/build/narration.wav   # voice + word timings
+.venv/bin/python tools/timeline.py $V                      # part gaps, captions.srt, final narration
+.venv/bin/python tools/music.py <seconds> $V/build/music.wav --key D --seed 1   # original music bed
+# mix narration + music into build/mix.wav (see tools/assemble.py mix())
+node tools/animate.mjs $V --stills 10,60,120               # QA stills
+node tools/animate.mjs $V --format wide                    # 16:9 render
+node tools/animate.mjs $V --format vertical                # 60 s vertical cut
+.venv/bin/python tools/assemble.py $V wide
+.venv/bin/python tools/assemble.py $V vertical
+```
+Build outputs (`build/`) aren't committed except `timeline.json` and `captions.srt`.
+
 ## Stages (each one needs approval)
 1. Tooling check ✅
-2. Script: `videos/<id>/script.md`
-3. Storyboard and style frames
-4. Voice samples
+2. Script: `videos/<id>/script.md` ✅
+3. Storyboard and style frames ✅
+4. Voice samples ✅ (`am_michael`, speed 0.95)
 5. Production (16:9 video plus a 60-second vertical cut)
 6. Publish pack
 
 ## Videos
 | # | Title | Stage |
 |---|---|---|
-| 001 | Can a curse touch a believer? | Script draft |
+| 001 | Can a curse touch a believer? | Production (Stage 5) |
