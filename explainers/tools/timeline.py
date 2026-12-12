@@ -13,6 +13,7 @@ import numpy as np
 import soundfile as sf
 
 LEAD, PART_GAP, TAIL = 0.6, 1.6, 3.5
+ROW_GAP = 0.3  # pause between rows (matches narrate.py --pause)
 MAX_CHARS = 38
 
 
@@ -27,10 +28,13 @@ def parts_by_row(script):
     return out
 
 
-def fix_quotes(words):
-    """Kokoro attaches an opening quote to the previous word; move it, then curl quotes."""
+def fix_quotes(words, text=""):
+    """Kokoro attaches an opening quote to the previous word, or drops it at the start
+    of a row; put it back on the right word, then curl the quotes."""
     words = [dict(w) for w in words]
     open_q = False
+    if text.startswith('"') and words and not words[0]["w"].startswith('"'):
+        words[0]["w"] = '"' + words[0]["w"]
     for i, w in enumerate(words):
         text, out = w["w"], ""
         for ch in text:
@@ -87,11 +91,11 @@ def main(video_dir):
         rows.append({
             "row": r["row"], "part": part, "start": round(t, 3), "end": round(t + len(seg) / sr, 3),
             "text": r["text"],
-            "words": fix_quotes([{"w": w["w"], "s": round(w["s"] + shift, 3), "e": round(w["e"] + shift, 3)} for w in r["words"]]),
+            "words": fix_quotes([{"w": w["w"], "s": round(w["s"] + shift, 3), "e": round(w["e"] + shift, 3)} for w in r["words"]], r["text"]),
         })
-        t += len(seg) / sr + 0.45
+        t += len(seg) / sr + ROW_GAP
         prev_part = part
-    duration = round(t - 0.45 + TAIL, 3)
+    duration = round(t - ROW_GAP + TAIL, 3)
 
     out = np.zeros(int(duration * sr) + 1, dtype=np.float32)
     for start, seg in pieces:

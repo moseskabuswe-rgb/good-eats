@@ -32,10 +32,10 @@ Every video lives in `videos/<id>-<slug>/`: `script.md` (approved script), `stor
 
 ```bash
 V=videos/001-curse-and-the-believer
-.venv/bin/python tools/narrate.py $V/script.md --voice am_michael --out $V/build/narration.wav   # voice + word timings
+.venv/bin/python tools/narrate.py $V/script.md --voice am_eric --speed 1.08 --pause 0.3 --out $V/build/narration.wav   # voice + word timings
 .venv/bin/python tools/timeline.py $V                      # part gaps, captions.srt, final narration
 .venv/bin/python tools/music.py <seconds> $V/build/music.wav --key D --seed 1   # original music bed
-# mix narration + music into build/mix.wav (see tools/assemble.py mix())
+.venv/bin/python tools/assemble.py $V mix                 # narration (polished) + ducked music -> build/mix.wav
 node tools/animate.mjs $V --stills 10,60,120               # QA stills
 node tools/animate.mjs $V --format wide                    # 16:9 render
 node tools/animate.mjs $V --format vertical                # 60 s vertical cut
@@ -48,7 +48,7 @@ Build outputs (`build/`) aren't committed except `timeline.json` and `captions.s
 1. Tooling check ✅
 2. Script: `videos/<id>/script.md` ✅
 3. Storyboard and style frames ✅
-4. Voice samples ✅ (`am_michael`, speed 0.95)
+4. Voice samples ✅ (`am_eric`, speed 1.08, 0.3 s pauses, sharper vocal mix)
 5. Production (16:9 video plus a 60-second vertical cut)
 6. Publish pack
 

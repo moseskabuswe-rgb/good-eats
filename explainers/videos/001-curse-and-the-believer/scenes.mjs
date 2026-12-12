@@ -657,7 +657,9 @@ export const vertical = {
     { rows: [4], focusX: 960, scale: 0.78, noHeader: true },
     { rows: [13], focusX: 960, scale: 0.9 },
     { rows: [19, 20], focusX: 1150, scale: 0.95 },
+    { rows: [21], focusX: 1400, scale: 0.95 },
     { rows: [23], focusX: 640, scale: 0.98 },
+    { rows: [24], focusX: 960, scale: 0.88 },
     { rows: [37], focusX: 1180, scale: 0.9 },
   ],
   header: () => `
