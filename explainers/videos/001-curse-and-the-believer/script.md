@@ -3,7 +3,7 @@
 **Status:** draft for approval (Stage 2)
 **Length target:** 5–6 min, 750–850 narration words
 **Bible text on screen:** Berean Standard Bible (BSB), public domain. Quotes were checked word for word against the BSB.
-**⚠️ = a pastor should double-check this claim** (notes at the bottom).
+**⚠️ = a point where Christians read Scripture differently** (notes at the bottom).
 
 **Visual idea for this video:** Proverbs 26:2 pictures an undeserved curse as a bird that can't find anywhere to land. Here the curse is a small ink-black swallow. It circles Ruth in Part 1, keeps looking for a perch in every section, and flies off for good at the end. Ruth is a composite character, not a real person.
 
@@ -84,7 +84,7 @@
 
 ---
 
-## ⚠️ For a pastor to check
+## ⚠️ Interpretation notes (where the camps differ)
 
 1. **"Limited and borrowed … a created being, not a rival god" (#9).** The word "borrowed" means Satan acts only within God's permission (Job 1:12, 2:6). Colossians 1:16 says all "rulers and authorities" were created, and most evangelicals take that to include fallen spiritual powers. Please check that "borrowed" doesn't sound like God hands out evil power.
 2. **Which view "we land" on (#10–11).** Evangelicals really do disagree on whether a Christian can be "demonized" (the deliverance ministry view) or only attacked from outside, which is the more common Reformed and evangelical view. The script states both and lands on the second. A pastor may want to soften "cannot own them", or name the deliverance view more fully, so its holders feel fairly represented.
